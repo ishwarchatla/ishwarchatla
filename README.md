@@ -71,15 +71,6 @@
 </p>
 
 ---
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ishwarc04&theme=tokyo-night"/>
-
-</p>
-
 ---
 
 ---
